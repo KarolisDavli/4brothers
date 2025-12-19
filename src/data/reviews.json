@@ -2,26 +2,26 @@
 	{
 		"id": 1,
 		"author": "Jane Doe",
-		"review": "The food was amazing! I loved the atmosphere and the service was great."
+		"review": "The kebabs were packed with flavour and so fresh! Great vibes and friendly staff."
 	},
 	{
 		"id": 2,
 		"author": "John Smith",
-		"review": "The best Italian food I've ever had. I can't wait to come back!"
+		"review": "Best shawarma in Limassol by far. I’m definitely coming back for more."
 	},
 	{
 		"id": 3,
 		"author": "Alice Johnson",
-		"review": "The pasta was perfectly cooked and the sauce was delicious. I highly recommend this restaurant."
+		"review": "Loved the mixed grill wrap — juicy meat and the sauces were perfect. Highly recommend!"
 	},
 	{
 		"id": 4,
 		"author": "Bob Brown",
-		"review": "The pizza was fantastic! I will definitely be ordering from here again."
+		"review": "The delivery was super fast and the food arrived hot and tasty. Will order again!"
 	},
 	{
 		"id": 5,
 		"author": "Sarah Wilson",
-		"review": "The tiramisu was to die for. I will be dreaming about it for weeks."
+		"review": "Their fries and garlic sauce are the best combo ever. Always a treat to eat here."
 	}
 ]

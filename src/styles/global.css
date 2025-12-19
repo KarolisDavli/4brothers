@@ -2,10 +2,16 @@
 @plugin "@tailwindcss/typography";
 
 @theme {
-	--font-inter: "Inter", "sans-serif";
-	--color-brand-green: #157f71;
-	--color-brand-red: #db1d00;
+  --font-inter: "Inter", "sans-serif";
+  --color-brand-red: #db1d00; /* your existing red */
+  --color-brand-green: #157f71; /* optional - you can keep or replace */
+  --color-brand-neutral-dark: #222222; /* dark gray for text */
+  --color-brand-neutral-light: #f9f9f9; /* light background */
+  --color-brand-accent: #f0e5d8; /* warm beige for accents */
 }
+
+
+
 
 @utility container {
 	margin-inline: auto;
@@ -36,6 +42,12 @@
 	h6 {
 		font-size: var(--text-lg);
 	}
+
+	h1, h2, h3, h4, h5, h6 {
+  letter-spacing: 0.03em;
+  text-transform: uppercase; /* Optional: for a bold, street-food sign look */
+}
+
 
 	@variant lg {
 		h1 {
@@ -123,6 +135,12 @@ body {
 	@apply h-full scroll-smooth font-inter text-gray-700;
 }
 
+body {
+  @apply text-brand-neutral-dark;
+  background-color: var(--color-brand-neutral-light);
+}
+
+
 h1,
 h2,
 h3,
@@ -171,7 +189,7 @@ p {
 }
 
 .button-green {
-	@apply bg-brand-green hover:bg-brand-green/80 text-white focus-visible:outline-brand-green;
+	@apply bg-brand-red hover:bg-brand-red/80 text-white focus-visible:outline-brand-red;
 }
 
 .button-red {
@@ -187,7 +205,7 @@ p {
 }
 
 .menu-item-active:not(.menu-item-highlighted) {
-	@apply text-brand-green font-bold;
+	@apply font-bold;
 }
 
 [x-cloak] {

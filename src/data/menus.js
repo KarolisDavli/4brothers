@@ -24,11 +24,7 @@ export const menuMain = [
         url: "/contact",
         highlighted: false,
     },
-    {
-        name: "Book",
-        url: "/book",
-        highlighted: true,
-    },
+    
 ];
 
 export const footerPrimary = [

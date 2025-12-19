@@ -14,7 +14,7 @@ const pathname = rmTrailingSlash(Astro.url.pathname);
 	<div class="container py-6">
 		<nav class="flex items-center justify-between" aria-label="Global">
 			<a href="/" class="-m-1.5 p-1.5">
-				<p class="font-bold text-4xl text-brand-green">Astro<span class="text-brand-red bg-brand-red/5 px-3 ml-1 rounded-lg">Pie</span></p>
+				<p class="font-bold text-4xl text-brand-green"><span class="text-brand-red px-3 ml-1 rounded-lg">4 Borthers Food</span></p>
 			</a>
 			<div class="flex lg:hidden">
 				<button
@@ -43,8 +43,9 @@ const pathname = rmTrailingSlash(Astro.url.pathname);
 				{
 					menuMain.map((item) => (
 						<a
-							href={item.url}
-							class={`transition text-base/6 font-semibold hover:text-brand-green ${item.highlighted ? "menu-item-highlighted" : ""} ${pathname === item.url ? "menu-item-active" : ""}`}
+							href="#"
+							
+							class={`transition text-base/6 font-semibold hover:text-brand-red ${item.highlighted ? "menu-item-highlighted" : ""} ${pathname === item.url ? "menu-item-active" : ""}`}
 						>
 							{item.name}
 						</a>
@@ -66,7 +67,7 @@ const pathname = rmTrailingSlash(Astro.url.pathname);
 			>
 				<div class="flex items-center justify-between">
 					<a href="/" class="-m-1.5 p-1.5">
-						<p class="font-bold text-4xl text-brand-green">Astro<span class="text-brand-red">Pie</span></p>
+				<p class="font-bold text-4xl text-brand-green"><span class="text-brand-red px-3 ml-1 rounded-lg">4 Borthers Food</span></p>
 					</a>
 					<button type="button" class="-m-2.5 p-2.5 text-brand-red" @click="open = false">
 						<span class="sr-only">Close menu</span>
@@ -90,7 +91,7 @@ const pathname = rmTrailingSlash(Astro.url.pathname);
 								menuMain.map((item) => (
 									<a
 										@click="open = false"
-										href={item.url}
+										href="#"
 										class={`block py-2 text-center font-semibold text-3xl ${item.highlighted ? "menu-item-highlighted w-max mx-auto !px-8 !py-2" : ""} ${pathname === item.url ? "menu-item-active" : ""}`}
 									>
 										{item.name}
